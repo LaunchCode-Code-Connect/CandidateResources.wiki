@@ -12,12 +12,16 @@ Please view the side bar for different resources to continue growing your techni
 |   | PowerBI  |   |   | 
 
 General Candidate Resource Recommendations<br />
-[General Learning Roadmaps](https://roadmap.sh/)<br />
-[JavaScript 30 Challenge](https://javascript30.com/)<br />
-[Data Analysis Project Ideas](https://www.datacamp.com/blog/data-analytics-projects-all-levels)<br />
-[Projects to Practice Your Coding Skills](https://www.freecodecamp.org/news/more-project-ideas-to-improve-your-coding-skills-99f48d09bb4b/)<br />
-[Coding Exercises](https://docs.codewars.com/)<br />
-[Learn to Code in Python or JavaScript by Making Games](https://codecombat.com/)<br />
-[More Games to Help Develop Coding Skills](https://skillcrush.com/blog/free-coding-games/)
+|Resource Name | Description | Skills It Improves|
+|---|---|---|
+|[General Learning Roadmaps](https://roadmap.sh/) | test | test |
+|[JavaScript 30 Challenge](https://javascript30.com/) | test | test |
+|[Data Analysis Project Ideas](https://www.datacamp.com/blog/data-analytics-projects-all-levels) | test | test |
+|[Projects to Practice Your Coding Skills](https://www.freecodecamp.org/news/more-project-ideas-to-improve-your-coding-skills-99f48d09bb4b/) | test | test |
+|[Coding Exercises](https://docs.codewars.com/) | test | test |
+|[Learn to Code in Python or JavaScript by Making Games](https://codecombat.com/)| test | test |
+|[More Games to Help Develop Coding Skills](https://skillcrush.com/blog/free-coding-games/)| test | test |
+
+
 
 
