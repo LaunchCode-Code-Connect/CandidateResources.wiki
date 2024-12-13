@@ -1,5 +1,5 @@
-# Introduction to Topic 
-Salesforce is a cloud-based Customer Relationship Management system (CRM). It allows for a better way to organize information about current or potential customers, meaning the employees can focus more on relationship building, streamlining processes, and improving profitability. You'll see it used for sales, admissions processes, or for tracking donors to name a few potential applications. In a Salesforce role, you will have the opportunity to either do database management work as a Salesforce Administrator or building the backend of automation processes as a Salesforce Developer.
+# Introduction to Salesforce
+Salesforce is a cloud-based Customer Relationship Management system (CRM). It allows for a better way to organize information about current or potential customers, meaning the employees can focus more on relationship building, streamlining processes, and improving profitability. You'll see it used for sales, admissions processes, or for tracking donors to name a few potential applications. In a Salesforce role, you will have the opportunity to either do database management work as a Salesforce Administrator or build the backend of automation processes as a Salesforce Developer.
 
 ## Why we recommend Salesforce
 Salesforce is one of the most well-known CRM platforms. There are opportunities to use it in a wide variety of industries including city governments, retail, education, and financial services. LaunchCode is seeing a growing need for candidates with Salesforce experience in the St. Louis market in particular!
