@@ -11,16 +11,14 @@ Please view the side bar for different resources to continue growing your techni
 | SQL  | SQL  |   | Python for Scripting  | 
 |   | PowerBI  |   |   | 
 
-General Candidate Resource Recommendations<br />
+### General Candidate Resource Recommendations
 |Resource Name | Description | Skills It Improves|
 |---|---|---|
 |[General Learning Roadmaps](https://roadmap.sh/) | Website with roadmaps on how to learn different skillsets associated with career paths| General Knowledge, Choose your own adventure! |
-|[JavaScript 30 Challenge](https://javascript30.com/) | test | test |
-|[Data Analysis Project Ideas](https://www.datacamp.com/blog/data-analytics-projects-all-levels) | test | test |
-|[Projects to Practice Your Coding Skills](https://www.freecodecamp.org/news/more-project-ideas-to-improve-your-coding-skills-99f48d09bb4b/) | test | test |
-|[Coding Exercises](https://docs.codewars.com/) | test | test |
-|[Learn to Code in Python or JavaScript by Making Games](https://codecombat.com/)| test | test |
-|[More Games to Help Develop Coding Skills](https://skillcrush.com/blog/free-coding-games/)| test | test |
+|[JavaScript 30 Challenge](https://javascript30.com/) | Looking to improve your vanilla JavaScrip Tools? Take the 30 day challenge to build several projects over the course of 30 days and strengthen your JavaScript dev skills | JavaScript |
+|[Data Analysis Project Ideas](https://www.datacamp.com/blog/data-analytics-projects-all-levels) | Want to build a data analysis project but not sure where to get started? Check out this list from DataCamp on projects they recommend folk learn to build up their data analysis skills | SQL, Python, R, General Data Analysis |
+|[Projects to Practice Your Coding Skills](https://www.freecodecamp.org/news/more-project-ideas-to-improve-your-coding-skills-99f48d09bb4b/) | Even more Project Ideas across different levels of complexity | General Developer Skills |
+|[Coding Exercises](https://docs.codewars.com/) | Want shorter exercises to keep your live coding skills up to date? Check out Code Wars for small problems to solve. We recommend setting a 20 minute timer and practicing talking aloud while you are solving the exercise to practice your live coding skills. | Live Coding Practice |
 
 
 
