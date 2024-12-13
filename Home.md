@@ -9,7 +9,7 @@ Please view the sidebar for different resources to continue growing your technic
 ### Current Top Skills
 | Web and Software<br /> Development  | Data Analysis  | Mainframe  | Misc   |  
 |---|---|---|---|
-| Java  | Python   | Cobol  | [AWS](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/AWS-and-Cloud)  | 
+| [Java](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Software-Development)  | Python   | Cobol  | [AWS](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/AWS-and-Cloud)  | 
 | SQL  | SQL  |   | Python for Scripting  | 
 |   | PowerBI  |   |   | 
 
