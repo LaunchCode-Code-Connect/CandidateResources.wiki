@@ -4,5 +4,4 @@ Here are the most frequent Career Paths LaunchCode has opportunities in with Plu
 | Career Path Name | Description  | Skills Asked For |  
 |---|---|---|
 | Data Analyst  | description coming soon!   | Python, R, SQL, Microsoft Excel, PowerBI  | 
-| Salesforce Administrator  | description coming soon!  | Salesforce Flows, Working with APIs, Apex   | 
-| Software Developer | description coming soon!  |  Java, SQL, C# |   
+| [Salesforce Developer](https://app.pluralsight.com/paths/certificate/salesforce-certified-platform-developer-i-update) | description coming soon!  |  Salesforce Flows, Working with APIs, Apex   | 
