@@ -1,7 +1,6 @@
 ![LaunchCode_darkblue](https://github.com/user-attachments/assets/e66b302a-74e8-49d1-bad0-1bc23e6a4dab)
 
-#Welcome to the CandidateResources wiki!
-
+# Welcome to the Candidate Resources wiki!
 
 Please view the side bar for different resources to continue growing your technical and professional skills!
 
