@@ -7,7 +7,8 @@ Salesforce is one of the most well-known CRM platforms. There are opportunities 
 ### Salesforce Administrator Path
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
-| [Salesforce Admin Basics](https://trailhead.salesforce.com/content/learn/trails/force_com_admin_beginner)  | This course takes you through the fundamentals of what it looks like to be a Salesforce Administrator.  | Salesforce, Process Automation, Data Analytics and Management | 8 hours| 
+| [Salesforce Admin Basics](https://trailhead.salesforce.com/content/learn/trails/force_com_admin_beginner)  | This course takes you through the fundamentals of what it looks like to be a Salesforce Administrator.  | Salesforce, Process Automation, Data Analytics and Management | 8 hours|
+|[Report and Dashboard building in Salesforce](https://trailhead.salesforce.com/content/learn/modules/lex_implementation_reports_dashboards?trail_id=force_com_admin_beginner)| Learn how to develop the reports that will guide the decisions that your business makes to improve. This track will show you how to generate reports and then visualize them to create dashboards. | Generating Reports, Data Visualization | 2 hours | 
 
 
 ### Salesforce Developer Path
