@@ -16,7 +16,6 @@ Please view the sidebar for different resources to continue growing your technic
 ### General Candidate Resource Recommendations
 |Resource Name | Description | Skills It Improves|
 |---|---|---|
-|[General Learning Roadmaps](https://roadmap.sh/) | Website with roadmaps on how to learn different skillsets associated with career paths| General Knowledge, Choose your own adventure! |
 |[JavaScript 30 Challenge](https://javascript30.com/) | Looking to improve your vanilla JavaScrip Tools? Take the 30 day challenge to build several projects over the course of 30 days and strengthen your JavaScript dev skills | JavaScript |
 |[Data Analysis Project Ideas](https://www.datacamp.com/blog/data-analytics-projects-all-levels) | Want to build a data analysis project but not sure where to get started? Check out this list from DataCamp on projects they recommend folk learn to build up their data analysis skills | SQL, Python, R, General Data Analysis |
 |[Projects to Practice Your Coding Skills](https://www.freecodecamp.org/news/more-project-ideas-to-improve-your-coding-skills-99f48d09bb4b/) | Even more Project Ideas across different levels of complexity | General Developer Skills |
