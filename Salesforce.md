@@ -19,9 +19,10 @@ Salesforce is one of the most well-known CRM platforms. There are opportunities 
 |[Get Started with Salesforce Development](https://trailhead.salesforce.com/content/learn/projects/get-started-with-salesforce-development)| Not sure how to get started as a Salesforce Developer? Check out this course to learn how to set up a dev environment and write some sample business logic using Apex. | Apex, App Development | 2 hours |
 |[Salesforce Platform API Basics](https://trailhead.salesforce.com/content/learn/modules/api_basics)| Learn about the different Salesforce Platform APIs that you will use as a Salesforce Developer| API, Data Management | 2 hours|
 
-https://trailhead.salesforce.com/content/learn/trails/force_com_dev_beginner
+
 
 
 <!---
  |[]()| description | skills | time|
+https://trailhead.salesforce.com/content/learn/trails/force_com_dev_beginner
 --->
