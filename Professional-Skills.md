@@ -14,6 +14,9 @@ Interviewing, Networking, Commmunication, and other skills are incredibly import
 |[Interview Practice with Peers on Exponent](https://www.tryexponent.com/practice?src=nav)| Offers the opportunity to connect with peers wanting to move into the tech industry to get practice doing technical and non-technical interviews. Free plan offers limited monthly credits to utilize. | Interviewing |
 |[Resources for Prepping for an interview](https://codesignal.com/blog/interview-prep/)| Contains articles that help to prep for interviews across a wide range of technical careers. | Interviewing |
 
+### Resume Resources
+| Course Name | Description  | Skills Covered |  
+|---|---|---|
 
 <!---
  |[]()| description | skills |
