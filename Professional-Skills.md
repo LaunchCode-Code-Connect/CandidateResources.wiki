@@ -17,7 +17,7 @@ Interviewing, Networking, Commmunication, and other skills are incredibly import
 ### Resume Resources
 | Course Name | Description  | Skills Covered |  
 |---|---|---|
-
+|[]()| description | skills |
 <!---
  |[]()| description | skills |
 |[LaunchCode Form to Practice your STAR Method Answers](https://docs.google.com/forms/d/e/1FAIpQLScZghjJbArmBgy36G1LbBGIljj-N3LX5LvG6pKJ-jSghwSSsA/viewform)| Use this form to get feedback from LaunchCode's Career Outcomes team on your STAR Method answers.| STAR Method Interviewing |
