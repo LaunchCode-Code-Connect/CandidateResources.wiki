@@ -6,7 +6,7 @@ Every month, LaunchCode's Career Outcomes teams hosts Lunch N' Learn session wit
 ### 2025
 | Session Name | Description  | Skills Covered | Resources |
 |---|---|---|---|
-|[How to Get Started on Project Work]()| This session covers an example on how to get started on project work. It will take you through the brainstorming process, how to lay out a project planning document, and finally start setting up a schedule for you to complete the project. | Project Ideation and Set Up | [Sample Solo Project Planning.pdf](https://github.com/user-attachments/files/18382167/Sample.Solo.Project.Planning.pdf), [Solo Project Planning Template](https://docs.google.com/document/d/1DehG6ZJlpg9P6nTlOChcKfHASnvk3ffqLjTaX7FjseU/copy?usp=sharing) |
+|[How to Get Started on Project Work]()| This session covers an example on how to get started on project work. It will take you through the brainstorming process, how to lay out a project planning document, and finally start setting up a schedule for you to complete the project. | Project Ideation and Set Up | [Solo Project Planning Template](https://docs.google.com/document/d/1DehG6ZJlpg9P6nTlOChcKfHASnvk3ffqLjTaX7FjseU/copy?usp=sharing) |
 
 ### 2024
 | Session Name | Description  | Skills Covered | 
