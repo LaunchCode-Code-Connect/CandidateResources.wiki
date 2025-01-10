@@ -4,9 +4,9 @@ Salesforce is a cloud-based Customer Relationship Management system (CRM). It al
 ## Why we recommend Salesforce
 Salesforce is one of the most well-known CRM platforms. There are opportunities to use it in a wide variety of industries including city governments, retail, education, and financial services. LaunchCode is seeing a growing need for candidates with Salesforce experience in the St. Louis market in particular!
 
-## Skill Update!
+<! --- ## Skill Update!
 Have you completed one of the courses below or a different course or certification related to Salesforce? If you are an active candidate working with LaunchCode, please let us know by filling out [this form](https://qualtricsxmfcfksgcjd.qualtrics.com/jfe/form/SV_6EuX8AuzSihyQRg). Our team reviews submissions on a weekly basis and will update your LaunchCode candidate profile with a note to let the Career Outcomes team know that you have completed a new course!
-
+--->
 ### Salesforce Administrator Path
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
