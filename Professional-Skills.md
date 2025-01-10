@@ -17,6 +17,7 @@ Interviewing, Networking, Commmunication, and other skills are incredibly import
 ### Resume Resources
 | Course Name | Description  | Skills Covered |  
 |---|---|---|
+|[]()| description | skills |
 
 
 <!---
