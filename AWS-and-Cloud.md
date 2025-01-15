@@ -28,44 +28,44 @@ All of the material that precedes this is a great starting point. If you already
 
 # Software Developer Track for AWS
 
-## Core Development Skills
+### Core Development Skills
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
 |[AWS Lambda Deep Dive]()| Comprehensive serverless development | Lambda, API Gateway, Event Processing | 15 hours |
 |[AWS Developer Tools Deep Dive]()| CI/CD and development tools | CodeBuild, CodePipeline, CodeDeploy | 10 hours |
 |[Elastic Beanstalk for Developers]()| Application deployment and management | EB CLI, Configuration, Deployment Strategies | 8 hours |
 
-## Container Development
+### Container Development
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
 |[Docker on AWS]()| Container basics and AWS integration | Docker, ECR, Basic Orchestration | 6 hours |
 |[AWS App Runner Fundamentals]()| Containerized application deployment | App Runner, Container Services, Auto Scaling | 4 hours |
 |[Amazon ECS In Depth]()| Container orchestration with ECS | ECS, Task Definitions, Service Discovery | 8 hours |
 
-## Advanced Development Topics
+### Advanced Development Topics
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
 |[AWS Step Functions]()| Serverless workflow orchestration | State Machines, Workflow Design, Integration | 6 hours |
 |[DynamoDB for Developers]()| NoSQL database development | DynamoDB, Data Modeling, Queries | 8 hours |
 |[AWS SDK Development]()| Programming with AWS SDKs | SDK Integration, Best Practices, Error Handling | 6 hours |
 
-# Infrastructure Engineering Track for AWS
+## Infrastructure Engineering Track for AWS
 
-## Infrastructure as Code Fundamentals
+### Infrastructure as Code Fundamentals
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
 |[AWS CDK Fundamentals]()| Basic CDK concepts and usage | TypeScript/Python, Constructs, Stacks | 8 hours |
 |[CloudFormation Deep Dive]()| Advanced CloudFormation techniques | Templates, Nested Stacks, Custom Resources | 12 hours |
 |[Terraform with AWS]()| Infrastructure management with Terraform | HCL, State Management, Modules | 10 hours |
 
-## Networking and Security
+### Networking and Security
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
 |[Advanced VPC Networking]()| Complex networking scenarios | VPC Design, Transit Gateway, VPN | 8 hours |
 |[AWS Security Architecture]()| Security best practices | IAM, Security Groups, NACLs, WAF | 10 hours |
 |[AWS Control Tower]()| Multi-account management | Account Factory, Guardrails, Compliance | 6 hours |
 
-## Advanced Infrastructure Topics
+### Advanced Infrastructure Topics
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
 |[AWS Organizations]()| Multi-account strategy | Organization Units, SCPs, Cross-account access | 6 hours |
