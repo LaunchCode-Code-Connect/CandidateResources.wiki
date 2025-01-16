@@ -7,7 +7,8 @@ WIP
 ### SQL Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
- |[]()| description | skills | time|
+|[SQLBolt](https://sqlbolt.com/)| Using interactive modules, learn the foundations of SQL | SQL | unknown |
+|[]()| description | skills | time|
 
 ### General Database Admin Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
