@@ -24,9 +24,9 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 ### Cloud Developer Essentials
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[Building Applications Using AWS CDK](https://app.pluralsight.com/library/courses/aws-cdk-infrastructure-getting-started/)| Learn to deploy applications using AWS CDK | TypeScript/Python, IaC, AWS Services Integration | 12 hours |
-|[AWS Developer - From Code to Cloud](https://app.pluralsight.com/paths/skill/aws-development/)| Comprehensive development path for AWS | Lambda, API Gateway, DynamoDB, CloudFormation | 32 hours |
-|[Container Development on AWS](https://app.pluralsight.com/paths/skill/containers-on-aws/)| Learn containerization with AWS | Docker, ECS, EKS, ECR | 18 hours |
+|[AWS CDK - The Big Picture](https://app.pluralsight.com/library/courses/aws-cloud-development-kit-big-picture/table-of-contents)| Learn to deploy applications using AWS CDK | TypeScript/Python, IaC, AWS Services Integration | 2 hours |
+|[AWS Developer: Getting Started](https://app.pluralsight.com/library/courses/aws-developer-getting-started/table-of-contents)| Comprehensive development path for AWS | Lambda, API Gateway, DynamoDB, CloudFormation | 6 hours |
+|[AWS Container Services Deep Dive](https://app.pluralsight.com/library/courses/aws-container-services-deep-dive/table-of-contents)| Learn containerization with AWS | Docker, ECS, EKS, ECR | 4 hours |
 
 ## Advanced Learning Tracks
 
@@ -35,23 +35,23 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 #### Core Development Skills
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[AWS Lambda Deep Dive](https://app.pluralsight.com/library/courses/aws-developer-lambda-deep-dive/)| Comprehensive serverless development | Lambda, API Gateway, Event Processing | 15 hours |
-|[AWS Developer Tools Deep Dive](https://app.pluralsight.com/library/courses/aws-developer-tools-deep-dive/)| CI/CD and development tools | CodeBuild, CodePipeline, CodeDeploy | 10 hours |
-|[Elastic Beanstalk for Developers](https://app.pluralsight.com/library/courses/aws-elastic-beanstalk-deep-dive/)| Application deployment and management | EB CLI, Configuration, Deployment Strategies | 8 hours |
+|[AWS Lambda Deep Dive](https://app.pluralsight.com/library/courses/aws-lambda-deep-dive/table-of-contents)| Comprehensive serverless development | Lambda, API Gateway, Event Processing | 4 hours |
+|[AWS Developer Tools for CI/CD](https://app.pluralsight.com/library/courses/aws-developer-tools-code-series/table-of-contents)| CI/CD and development tools | CodeBuild, CodePipeline, CodeDeploy | 3 hours |
+|[AWS Elastic Beanstalk: Getting Started](https://app.pluralsight.com/library/courses/aws-elastic-beanstalk-getting-started/table-of-contents)| Application deployment and management | EB CLI, Configuration, Deployment Strategies | 2 hours |
 
 #### Container Development
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[Docker on AWS](https://app.pluralsight.com/library/courses/docker-aws-getting-started/)| Container basics and AWS integration | Docker, ECR, Basic Orchestration | 6 hours |
-|[AWS App Runner Fundamentals](https://app.pluralsight.com/library/courses/aws-app-runner-fundamentals/)| Containerized application deployment | App Runner, Container Services, Auto Scaling | 4 hours |
-|[Amazon ECS In Depth](https://app.pluralsight.com/library/courses/amazon-ecs-deep-dive/)| Container orchestration with ECS | ECS, Task Definitions, Service Discovery | 8 hours |
+|[Deploying Containerized Applications on AWS](https://app.pluralsight.com/library/courses/deploying-containerized-applications-aws/table-of-contents)| Container basics and AWS integration | Docker, ECR, Basic Orchestration | 3 hours |
+|[AWS Container Services Deep Dive](https://app.pluralsight.com/library/courses/aws-container-services-deep-dive/table-of-contents)| Modern container services on AWS | App Runner, Container Services, Auto Scaling | 4 hours |
+|[AWS ECS: Getting Started](https://app.pluralsight.com/library/courses/aws-ecs-getting-started/table-of-contents)| Container orchestration with ECS | ECS, Task Definitions, Service Discovery | 2 hours |
 
 #### Advanced Development Topics
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[AWS Step Functions](https://app.pluralsight.com/library/courses/aws-step-functions-getting-started/)| Serverless workflow orchestration | State Machines, Workflow Design, Integration | 6 hours |
-|[DynamoDB for Developers](https://app.pluralsight.com/library/courses/aws-dynamodb-deep-dive/)| NoSQL database development | DynamoDB, Data Modeling, Queries | 8 hours |
-|[AWS SDK Development](https://app.pluralsight.com/library/courses/aws-sdk-getting-started/)| Programming with AWS SDKs | SDK Integration, Best Practices, Error Handling | 6 hours |
+|[AWS Serverless Computing](https://app.pluralsight.com/library/courses/aws-serverless-computing/table-of-contents)| Serverless workflow orchestration | Step Functions, State Machines, Integration | 3 hours |
+|[DynamoDB for Developers](https://app.pluralsight.com/library/courses/aws-dynamodb-deep-dive/table-of-contents)| NoSQL database development | DynamoDB, Data Modeling, Queries | 3 hours |
+|[AWS Development with the AWS SDK](https://app.pluralsight.com/library/courses/aws-developer-sdk/table-of-contents)| Programming with AWS SDKs | SDK Integration, Best Practices, Error Handling | 2 hours |
 
 ### Infrastructure Engineering Track
 
