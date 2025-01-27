@@ -63,19 +63,23 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 |[AWS Networking Fundamentals](https://app.pluralsight.com/library/courses/aws-networking-fundamentals/table-of-contents/)| Configure Virtual Private Cloud | VPC Design, Data Transfer | 2 hours |
 |[AWS Certified Security - Speciality](https://app.pluralsight.com/paths/certificate/aws-certified-security-specialty-scs-c01/)| Threat Detection, logging, Data Protection, IAM, Management and Governance | AWS Config, IAM, Artifact, and more | 20 hours |
 
+#### Logging and Monitoring
+| Course Name | Description | Skills Covered | Time to Complete |
+|---|---|---|---|
+|[Monitoring AWS CloudFormation with CloudTrail](https://app.pluralsight.com/library/courses/monitoring-aws-cloudformation-cloudtrail/table-of-contents/)| AWS CloudTrail monitoring | CloudTrail | 1 hour |
+|[Logging and Security for Associate AWS Solutions Architechts](https://app.pluralsight.com/ilx/logging-and-security-for-associate-aws-solutions-architects/table-of-content)| Intro, Logging and Monitoring, Security, Recap | CloudWatch, CloudTrail, VPC, AWS Config, S3 | 8 hours |
+
 ## Learning Path Progression
 
 ### Software Developer Track:
-1. Complete Foundation Learning Paths
-2. Progress through Core Development Skills
-3. Explore Container Development
-4. Tackle Advanced Development Topics based on project needs
+1.Core Development Skills
+2. Container Development
+3. Advanced Development Topics
 
 ### Infrastructure Track:
-1. Complete Foundation Learning Paths
-2. Master Infrastructure as Code Fundamentals
-3. Study Networking and Security
-4. Explore Advanced Infrastructure Topics
+1. IaC Tools
+2. Networking and Security
+3. Logging and Monitoring
 
 ## Alternative Cloud Providers
 
