@@ -54,13 +54,12 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 #### Infrastructure as Code Fundamentals
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[CloudFormation Deep Dive](https://app.pluralsight.com/library/courses/aws-cloudformation-deep-dive/)| Advanced CloudFormation techniques | Templates, Nested Stacks, Custom Resources | 12 hours |
+|[Automate Infrastructure with AWS ClodFormation](https://app.pluralsight.com/paths/skill/automate-infrastructure-on-aws-with-cloudformation)| Infrastructure at scale, Automate AWS Resources | CloudFormation, CloudFormation Templates | 8 hours |
 |[Terraform with AWS](https://app.pluralsight.com/library/courses/terraform-getting-started/)| Infrastructure management with Terraform | HCL, State Management, Modules | 10 hours |
 
 #### Networking and Security
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[Automate Infrastructure with AWS ClodFormation](https://app.pluralsight.com/paths/skill/automate-infrastructure-on-aws-with-cloudformation)| Infrastructure at scale, Automate AWS Resources | CloudFormation, CloudFormation Templates | 8 hours |
 |[AWS Networking Fundamentals](https://app.pluralsight.com/library/courses/aws-networking-fundamentals/table-of-contents/)| Configure Virtual Private Cloud | VPC Design, Data Transfer | 2 hours |
 |[AWS Certified Security - Speciality](https://app.pluralsight.com/paths/certificate/aws-certified-security-specialty-scs-c01/)| Threat Detection, logging, Data Protection, IAM, Management and Governance | AWS Config, IAM, Artifact, and more | 20 hours |
 
