@@ -35,9 +35,8 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 #### Core Development Skills
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[AWS Lambda Deep Dive](https://app.pluralsight.com/library/courses/aws-lambda-deep-dive/table-of-contents)| Comprehensive serverless development | Lambda, API Gateway, Event Processing | 4 hours |
-|[AWS Developer Tools for CI/CD](https://app.pluralsight.com/library/courses/aws-developer-tools-code-series/table-of-contents)| CI/CD and development tools | CodeBuild, CodePipeline, CodeDeploy | 3 hours |
-|[AWS Elastic Beanstalk: Getting Started](https://app.pluralsight.com/library/courses/aws-elastic-beanstalk-getting-started/table-of-contents)| Application deployment and management | EB CLI, Configuration, Deployment Strategies | 2 hours |
+|[AWS Lambda Essentials](https://app.pluralsight.com/paths/skill/aws-lambda-essentials)| Comprehensive serverless development | Lambda, API Gateway, Event Processing | 19 hours |
+|[DevOps on AWS: Getting Started](https://app.pluralsight.com/library/courses/aws-operations-devops-getting-started/description)| CI/CD and development tools | CodeBuild, CodePipeline, CodeDeploy | 2 hours |
 
 #### Container Development
 | Course Name | Description | Skills Covered | Time to Complete |
