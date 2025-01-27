@@ -63,13 +63,6 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 |[AWS Networking Fundamentals](https://app.pluralsight.com/library/courses/aws-networking-fundamentals/table-of-contents/)| Configure Virtual Private Cloud | VPC Design, Data Transfer | 2 hours |
 |[AWS Certified Security - Speciality](https://app.pluralsight.com/paths/certificate/aws-certified-security-specialty-scs-c01/)| Threat Detection, logging, Data Protection, IAM, Management and Governance | AWS Config, IAM, Artifact, and more | 20 hours |
 
-#### Advanced Infrastructure Topics
-| Course Name | Description | Skills Covered | Time to Complete |
-|---|---|---|---|
-|[AWS Organizations](https://app.pluralsight.com/library/courses/aws-organizations-getting-started/)| Multi-account strategy | Organization Units, SCPs, Cross-account access | 6 hours |
-|[AWS Landing Zone](https://app.pluralsight.com/library/courses/aws-landing-zone-getting-started/)| Enterprise infrastructure setup | Account Structure, Compliance, Automation | 8 hours |
-|[Infrastructure Monitoring](https://app.pluralsight.com/library/courses/aws-monitoring-deep-dive/)| Monitoring and observability | CloudWatch, X-Ray, CloudTrail | 8 hours |
-
 ## Learning Path Progression
 
 ### Software Developer Track:
