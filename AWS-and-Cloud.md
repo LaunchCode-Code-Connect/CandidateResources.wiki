@@ -54,8 +54,8 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 #### Infrastructure as Code Fundamentals
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[Automate Infrastructure with AWS ClodFormation](https://app.pluralsight.com/paths/skill/automate-infrastructure-on-aws-with-cloudformation)| Infrastructure at scale, Automate AWS Resources | CloudFormation, CloudFormation Templates | 8 hours |
-|[Terraform with AWS](https://app.pluralsight.com/library/courses/terraform-getting-started/)| Infrastructure management with Terraform | HCL, State Management, Modules | 10 hours |
+|[Automate Infrastructure with AWS CloudFormation](https://app.pluralsight.com/paths/skill/automate-infrastructure-on-aws-with-cloudformation)| Infrastructure at scale, Automate AWS Resources | CloudFormation, CloudFormation Templates | 8 hours |
+|[Implementing Terraform with AWS](https://app.pluralsight.com/library/courses/implementing-terraform-aws/table-of-contents/)| Infrastructure management with Terraform | HCL, State Management, Modules | 10 hours |
 
 #### Networking and Security
 | Course Name | Description | Skills Covered | Time to Complete |
