@@ -46,9 +46,8 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 #### Advanced Development Topics
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[AWS Serverless Computing](https://app.pluralsight.com/library/courses/aws-serverless-computing/table-of-contents)| Serverless workflow orchestration | Step Functions, State Machines, Integration | 3 hours |
+|[Building Serverless Applications on AWS](https://app.pluralsight.com/paths/skill/building-serverless-applications-on-aws)| Serverless Architecture | React, AWS CDK, S3, CloudFront, API Gateway, AWS Cognito | 19 hours |
 |[DynamoDB for Developers](https://app.pluralsight.com/library/courses/aws-dynamodb-deep-dive/table-of-contents)| NoSQL database development | DynamoDB, Data Modeling, Queries | 3 hours |
-|[AWS Development with the AWS SDK](https://app.pluralsight.com/library/courses/aws-developer-sdk/table-of-contents)| Programming with AWS SDKs | SDK Integration, Best Practices, Error Handling | 2 hours |
 
 ### Infrastructure Engineering Track
 
