@@ -26,7 +26,7 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 |---|---|---|---|
 |[AWS CDK - The Big Picture](https://app.pluralsight.com/library/courses/aws-cloud-development-kit-big-picture/table-of-contents)| Learn to deploy applications using AWS CDK | TypeScript/Python, IaC, AWS Services Integration | 2 hours |
 |[AWS Developer: Getting Started](https://app.pluralsight.com/library/courses/aws-developer-getting-started/table-of-contents)| Comprehensive development path for AWS | Lambda, API Gateway, DynamoDB, CloudFormation | 6 hours |
-|[AWS Container Services Deep Dive](https://app.pluralsight.com/library/courses/aws-container-services-deep-dive/table-of-contents)| Learn containerization with AWS | Docker, ECS, EKS, ECR | 4 hours |
+|[Using Docker on AWS with the Command Line](https://app.pluralsight.com/library/courses/using-docker-aws/table-of-contents)| Learn containerization with AWS | AWS CLI, EC2, Fargate, EKS, ECR | 4 hours |
 
 ## Advanced Learning Tracks
 
