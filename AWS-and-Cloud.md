@@ -26,7 +26,6 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 |---|---|---|---|
 |[AWS CDK - The Big Picture](https://app.pluralsight.com/library/courses/aws-cloud-development-kit-big-picture/table-of-contents)| Learn to deploy applications using AWS CDK | TypeScript/Python, IaC, AWS Services Integration | 2 hours |
 |[AWS Developer: Getting Started](https://app.pluralsight.com/library/courses/aws-developer-getting-started/table-of-contents)| Comprehensive development path for AWS | Lambda, API Gateway, DynamoDB, CloudFormation | 6 hours |
-|[Using Docker on AWS with the Command Line](https://app.pluralsight.com/library/courses/using-docker-aws/table-of-contents)| Learn containerization with AWS | AWS CLI, EC2, Fargate, EKS, ECR | 4 hours |
 
 ## Advanced Learning Tracks
 
@@ -41,9 +40,8 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 #### Container Development
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[Deploying Containerized Applications on AWS](https://app.pluralsight.com/library/courses/deploying-containerized-applications-aws/table-of-contents)| Container basics and AWS integration | Docker, ECR, Basic Orchestration | 3 hours |
-|[AWS Container Services Deep Dive](https://app.pluralsight.com/library/courses/aws-container-services-deep-dive/table-of-contents)| Modern container services on AWS | App Runner, Container Services, Auto Scaling | 4 hours |
-|[AWS ECS: Getting Started](https://app.pluralsight.com/library/courses/aws-ecs-getting-started/table-of-contents)| Container orchestration with ECS | ECS, Task Definitions, Service Discovery | 2 hours |
+|[Using Docker on AWS with the Command Line](https://app.pluralsight.com/library/courses/using-docker-aws/table-of-contents)| Learn containerization with AWS | AWS CLI, EC2, Fargate, EKS, ECR | 4 hours |
+|[Deploying Containerized Applications](https://app.pluralsight.com/library/courses/deploying-containerized-applications/table-of-contents)| Containers and Orchestration | Docker, Docker Compose, Docker Swarm, Kubernetes, Serverless Containers in AWS | 4 hours |
 
 #### Advanced Development Topics
 | Course Name | Description | Skills Covered | Time to Complete |
