@@ -15,6 +15,7 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 |---|---|---|---|
 |[AWS Foundations](https://app.pluralsight.com/paths/skill/aws-foundations)| Foundational AWS concepts and services | Global Infrastructure, Identity and Access Management, Compute Fundamentals, and more | 5 hours |
 |[AWS Certified Cloud Practitioner](https://app.pluralsight.com/paths/certificate/aws-certified-cloud-practitioner-clf-c02)| Comprehensive overview of AWS cloud concepts | Cloud Concepts, Security, Architecture, Pricing | 14 hours |
+|[AWS Operations](https://app.pluralsight.com/paths/skill/aws-operations)| This path is a deep dive into different deployments on AWS and how to carry them out. You’ll learn about deployment applications and infrastructure. | Automation, Deployment of applications on AWS, Deployment of infrastructure on AWS, Operations Management on AWS, Blue Green Testing | 14 hours |
 
 ### General Cloud Developer Path
 | Course Name | Description | Skills Covered | Time to Complete |
