@@ -18,7 +18,6 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
 |[AWS Foundations](https://app.pluralsight.com/paths/skill/aws-foundations)| Foundational AWS concepts and services | Global Infrastructure, Identity and Access Management, Compute Fundamentals, and more | 5 hours |
-|[AWS Certified Cloud Practitioner](https://app.pluralsight.com/paths/certificate/aws-certified-cloud-practitioner-clf-c02)| Comprehensive overview of AWS cloud concepts | Cloud Concepts, Security, Architecture, Pricing | 14 hours |
 |[AWS Operations](https://app.pluralsight.com/paths/skill/aws-operations)| Deep dive into different deployments on AWS and how to carry them out | Automation, Deployment of applications and infrastructure, Operations Management, Blue Green Testing | 14 hours |
 
 ### Cloud Developer Essentials
@@ -36,7 +35,6 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 |---|---|---|---|
 |[AWS Lambda Essentials](https://app.pluralsight.com/paths/skill/aws-lambda-essentials)| Comprehensive serverless development | Lambda, API Gateway, Event Processing | 19 hours |
 |[DevOps on AWS: Getting Started](https://app.pluralsight.com/library/courses/aws-operations-devops-getting-started/description)| CI/CD and development tools | CodeBuild, CodePipeline, CodeDeploy | 2 hours |
-|[AWS Certified DevOps Engineer - Professional (DOP-C02)](https://app.pluralsight.com/paths/certificate/aws-certified-devops-engineer-professional)| Certification for DevOps Engineer - Professional | CloudFormation, Elastic Beanstalk, OpsWorks, and other AWS Tools | 34 hours |
 
 #### Container Development
 | Course Name | Description | Skills Covered | Time to Complete |
@@ -69,6 +67,15 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 |---|---|---|---|
 |[Monitoring AWS CloudFormation with CloudTrail](https://app.pluralsight.com/library/courses/monitoring-aws-cloudformation-cloudtrail/table-of-contents/)| AWS CloudTrail monitoring | CloudTrail | 1 hour |
 |[Logging and Security for Associate AWS Solutions Architechts](https://app.pluralsight.com/ilx/logging-and-security-for-associate-aws-solutions-architects/table-of-content)| Intro, Logging and Monitoring, Security, Recap | CloudWatch, CloudTrail, VPC, AWS Config, S3 | 8 hours |
+
+### AWS Certifications (Cloud Practitioner + The Big 3)
+| Course Name | Description | Skills Covered | Time to Complete |
+|---|---|---|---|
+|[AWS Certified Cloud Practitioner](https://app.pluralsight.com/paths/certificate/aws-certified-cloud-practitioner-clf-c02)| Comprehensive overview of AWS cloud concepts | Cloud Concepts, Security, Architecture, Pricing | 14 hours |
+|[AWS Certified Solutions Architect - Associate](https://app.pluralsight.com/paths/certificate/aws-certified-solutions-architect-associate-saa-c03)| AWS Architectural principles and services | IAM, S3, CloudFront, Storage Gateway, and more | 46 hours |
+|[AWS Certified Developer - Associate](https://app.pluralsight.com/paths/certificate/aws-certified-developer-associate-dva-c01)| Identify key features of AWS technologies and build serverless applications | DynamoDB, Elastic Beanstalk, Lambda, API Gateway, and more | 29 hours |
+|[AWS Certified SysOps Administrator - Associate](https://app.pluralsight.com/paths/certificate/aws-certified-sysops-admin-associate)| Deployment and Provisioning, monitoring and logging in AWS | EC2, RDS, VPC, Network ACLs, Security Groups, and more | 38 hours |
+
 
 ## Learning Path Progression
 
