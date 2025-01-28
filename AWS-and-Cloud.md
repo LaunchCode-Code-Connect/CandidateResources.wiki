@@ -36,6 +36,7 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 |---|---|---|---|
 |[AWS Lambda Essentials](https://app.pluralsight.com/paths/skill/aws-lambda-essentials)| Comprehensive serverless development | Lambda, API Gateway, Event Processing | 19 hours |
 |[DevOps on AWS: Getting Started](https://app.pluralsight.com/library/courses/aws-operations-devops-getting-started/description)| CI/CD and development tools | CodeBuild, CodePipeline, CodeDeploy | 2 hours |
+|[AWS Certified DevOps Engineer - Professional (DOP-C02)](https://app.pluralsight.com/paths/certificate/aws-certified-devops-engineer-professional)| Certification for DevOps Engineer - Professional | CloudFormation, Elastic Beanstalk, OpsWorks, and other AWS Tools | 34 hours |
 
 #### Container Development
 | Course Name | Description | Skills Covered | Time to Complete |
