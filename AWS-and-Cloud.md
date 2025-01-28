@@ -69,7 +69,7 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 |[Logging and Security for Associate AWS Solutions Architechts](https://app.pluralsight.com/ilx/logging-and-security-for-associate-aws-solutions-architects/table-of-content)| Intro, Logging and Monitoring, Security, Recap | CloudWatch, CloudTrail, VPC, AWS Config, S3 | 8 hours |
 
 ### AWS Certifications (Cloud Practitioner + The Big 3)
-Below you will find a list of certification courses within Pluralsight that is a great starting place for anyone looking to earn certifications with AWS. Most often individuals will start with the Cloud Practitioner course however, if you study for and complete the other 3 the Cloud Practitioner will come naturally as a lot of content is covered twice throughout each course.
+Below you will find a list of certification courses within Pluralsight that is a great starting place for anyone looking to earn certifications with AWS. Most often individuals will start with the Cloud Practitioner course however, if you study for and complete the other 3 the Cloud Practitioner exam and certification will come naturally as most content is covered twice throughout each course.
 
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
