@@ -23,7 +23,7 @@ Have you completed one of the courses below or a different course or certificati
 |[JavaScript 30 Challenge](https://javascript30.com/) | Looking to improve your vanilla JavaScrip Tools? Take the 30 day challenge to build several projects over the course of 30 days and strengthen your JavaScript dev skills | JavaScript |
 |[Data Analysis Project Ideas](https://www.datacamp.com/blog/data-analytics-projects-all-levels) | Want to build a data analysis project but not sure where to get started? Check out this list from DataCamp on projects they recommend folk learn to build up their data analysis skills | SQL, Python, R, General Data Analysis |
 |[Projects to Practice Your Coding Skills](https://www.freecodecamp.org/news/more-project-ideas-to-improve-your-coding-skills-99f48d09bb4b/) | Even more Project Ideas across different levels of complexity | General Developer Skills |
-|[Coding Exercises](https://github.com/LaunchCode-Code-Connect/2025-software-dev-problem-set) | LaunchCode Staff will be curating weekly problem set to encourage you to continue building your skills. We recommend setting a 20 minute timer and practicing talking aloud while you are solving the exercise to practice your live coding skills. | General Coding Practice, Live Coding Practice |
+|[Coding Exercises](https://github.com/LaunchCode-Code-Connect/2025-software-dev-problem-set) | With the help of NeetCode, LaunchCode has curated a problem set that will teach you the most common data structure & algorithm (DS&A) problems you will run into as a developer. We recommend setting a 25 minute timer and practicing talking aloud while you are solving the exercises to practice your live coding skills. | General Coding Practice, Live Coding Practice |
 
 
 
