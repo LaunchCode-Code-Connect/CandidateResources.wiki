@@ -12,10 +12,9 @@ Whether you are interested in studying for the exams and earning AWS Certificati
 - Infrastructure as Code (IaC) capabilities allow for repeatable and version-controlled deployments
 - Cost-effective scaling options for applications of any size
 
-<!--- 
 ## Skill Update!
 Have you completed one of the courses below or a different course or certification related to Salesforce? If you are an active candidate working with LaunchCode, please let us know by filling out [this form](https://forms.gle/1C6Bei8kKEvLB68JA). Our team reviews submissions on a weekly basis and will update your LaunchCode candidate profile with a note to let the Career Outcomes team know that you have completed a new course!
---->
+
 
 ## Foundation Learning Paths
 
