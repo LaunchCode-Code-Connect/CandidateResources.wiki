@@ -9,6 +9,7 @@ Even if you do not fill a Database Admin role specifically, many companies are l
 |---|---|---|---|
 |[SQLBolt](https://sqlbolt.com/)| Using interactive modules, learn the foundations of SQL | SQL | unknown |
 |[Pluralsight Intro to SQL](https://app.pluralsight.com/library/courses/sql-introduction/table-of-contents)| This course will take you through the foundations of SQL | SQL, Joins, Queries, Subqueries | 2 hours |
+|[SQL: Creating Tables, Selecting, Inserting, and Deleting Data](https://app.pluralsight.com/library/courses/sql-tables-selecting-inserting-deleting-data/table-of-contents)| This course will help you learn the basic database manipulation skills you'll need in order to be successful with SQL | Creating and removing Databases and Tables, Manipulating Tables | 42 minutes|
 
 ### General Database Admin Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
