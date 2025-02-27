@@ -12,7 +12,8 @@ Every month, LaunchCode's Career Outcomes teams hosts Lunch N' Learn session wit
 ### 2024
 | Session Name | Description  | Skills Covered | 
 |---|---|---|
-|[]()| description | skills |
+|[Keeping Your Skills Fresh](https://youtu.be/JQQXEoCVOyY)| In this session, our speaker takes you through how to continue to learn post class. | Project Building, Continued Education |
+|[Git Refresher](https://youtu.be/3BjlNtxKDIg)| This session gives a refresher on how to use Git effectively as a developer | Git |
 
 
 <!---
