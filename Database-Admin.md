@@ -11,7 +11,8 @@ Even if you do not fill a Database Admin role specifically, many companies are l
 |[Pluralsight Intro to SQL](https://app.pluralsight.com/library/courses/sql-introduction/table-of-contents)| This course will take you through the foundations of SQL | SQL, Joins, Queries, Subqueries | 2 hours |
 |[SQL: Creating Tables, Selecting, Inserting, and Deleting Data](https://app.pluralsight.com/library/courses/sql-tables-selecting-inserting-deleting-data/table-of-contents)| This course will help you learn the basic database manipulation skills you'll need in order to be successful with SQL | Creating and removing Databases and Tables, Manipulating Tables | 42 minutes|
  |[Learn SQL - Codecademy](https://www.codecademy.com/learn/learn-sql)| Learn the foundations of SQL through interactive lessons. Will require signing up for a free Codecademy Account. | Querires, Aggregate Functions | 5 Hours|
- |[SQL DDL: The Definitive Guide on Data Definition Language](https://www.dbvis.com/thetable/sql-ddl-the-definitive-guide-on-data-definition-language/)| Learn more about DDL Statements and how they are used to change database structures. | Create, Alter, Drop, and Truncate SQL Databases | N/A |
+|[SQL DDL: The Definitive Guide on Data Definition Language](https://www.dbvis.com/thetable/sql-ddl-the-definitive-guide-on-data-definition-language/)| Learn more about DDL Statements and how they are used to change database structures. | Create, Alter, Drop, and Truncate SQL Databases | N/A |
+|[SQL Tutorials](https://www.sqltutorial.org/)| This resource offers concepts, hands-on examples, and interactive quizzes in order to strengthen SQL Skills. | General SQL foundations | N/A |
 
 
 
