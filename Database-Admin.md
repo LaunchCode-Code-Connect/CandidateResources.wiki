@@ -15,12 +15,12 @@ Even if you do not fill a Database Admin role specifically, many companies are l
 |[SQL Tutorials](https://www.sqltutorial.org/)| This resource offers concepts, hands-on examples, and interactive quizzes in order to strengthen SQL Skills. | General SQL foundations | N/A |
 
 
-
+<!---
 ### General Database Admin Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
  |[]()| description | skills | time|
-
+--->
 
 
 
