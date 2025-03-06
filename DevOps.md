@@ -15,7 +15,7 @@ Course Name | Description | Skills Covered | Time to Complete
 ### Python
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops)| Visual guide mapping out the DevOps landscape with learning resources | DevOps Tools, Infrastructure, Python Scripting | Self-paced |
+[Python for Linux System Administration](https://app.pluralsight.com/library/courses/python-linux-system-administration/table-of-contents)| System admin and scripting with Python | Python, Text manipulation, Scripting with Linux | 3 hours |
 
 ### Node
 | Course Name | Description | Skills Covered | Time to Complete |
