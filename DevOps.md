@@ -15,35 +15,35 @@ Course Name | Description | Skills Covered | Time to Complete
 ### Python
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops)(https://roadmap.sh/devops) | Visual guide mapping out the DevOps landscape with learning resources | DevOps Tools, Infrastructure, Python Scripting | Self-paced |
+[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops)| Visual guide mapping out the DevOps landscape with learning resources | DevOps Tools, Infrastructure, Python Scripting | Self-paced |
 
 ### Node
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops)](https://roadmap.sh/devops)| Visual guide mapping out the DevOps landscape with learning resources | DevOps Tools, Node.js, Automation | Self-paced |
+[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops) | Visual guide mapping out the DevOps landscape with learning resources | DevOps Tools, Node.js, Automation | Self-paced |
 
 ## AWS
 ### CLI
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops)](https://roadmap.sh/devops)| Visual guide mapping out the DevOps landscape with learning resources | AWS CLI, Cloud Infrastructure, DevOps Tools | Self-paced |
+[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops) | Visual guide mapping out the DevOps landscape with learning resources | AWS CLI, Cloud Infrastructure, DevOps Tools | Self-paced |
 
 ### IaC
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops)](https://roadmap.sh/devops)| Visual guide mapping out the DevOps landscape with learning resources | AWS, Infrastructure as Code, Automation | Self-paced |
+[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops) | Visual guide mapping out the DevOps landscape with learning resources | AWS, Infrastructure as Code, Automation | Self-paced |
 
 ### SDK
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops)](https://roadmap.sh/devops)| Visual guide mapping out the DevOps landscape with learning resources | AWS SDK, Cloud Integration, API Usage | Self-paced |
+[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops)| Visual guide mapping out the DevOps landscape with learning resources | AWS SDK, Cloud Integration, API Usage | Self-paced |
 
 ## Infra
 ### Terraform
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[[Automating Infrastructure on DigitalOcean with Terraform](https://www.digitalocean.com/community/tutorials/how-to-use-terraform-with-digitalocean)](https://www.digitalocean.com/community/tutorials/how-to-use-terraform-with-digitalocean)| Guide to infrastructure as code using Terraform with DigitalOcean | Terraform, IaC, Resource Management | 2 hours |
-|[[HashiCorp Learn - Terraform](https://learn.hashicorp.com/terraform)](https://learn.hashicorp.com/terraform)| Official Terraform tutorials covering everything from basics to advanced concepts | Terraform, IaC, Modules, State Management | 6 hours |
+[Automating Infrastructure on DigitalOcean with Terraform](https://www.digitalocean.com/community/tutorials/how-to-use-terraform-with-digitalocean)| Guide to infrastructure as code using Terraform with DigitalOcean | Terraform, IaC, Resource Management | 2 hours |
+[HashiCorp Learn - Terraform](https://learn.hashicorp.com/terraform)| Official Terraform tutorials covering everything from basics to advanced concepts | Terraform, IaC, Modules, State Management | 6 hours |
 
 ## Pipelines
 ### Jenkins
