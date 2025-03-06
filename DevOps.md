@@ -10,12 +10,12 @@ Course Name | Description | Skills Covered | Time to Complete
 ### Bash
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[[FreeCodeCamp's DevOps Course](https://www.freecodecamp.org/news/devops-engineering-course-for-beginners/)](https://www.freecodecamp.org/news/devops-engineering-course-for-beginners/)| Video-based course covering DevOps fundamentals and tools | DevOps Tools, Bash Scripting, Automation | 12 hours |
+[FreeCodeCamp's DevOps Course](https://www.freecodecamp.org/news/devops-engineering-course-for-beginners/) | Video-based course covering DevOps fundamentals and tools | DevOps Tools, Bash Scripting, Automation | 12 hours |
 
 ### Python
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops)](https://roadmap.sh/devops)| Visual guide mapping out the DevOps landscape with learning resources | DevOps Tools, Infrastructure, Python Scripting | Self-paced |
+[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops)(https://roadmap.sh/devops) | Visual guide mapping out the DevOps landscape with learning resources | DevOps Tools, Infrastructure, Python Scripting | Self-paced |
 
 ### Node
 | Course Name | Description | Skills Covered | Time to Complete |
