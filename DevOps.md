@@ -26,7 +26,8 @@ Course Name | Description | Skills Covered | Time to Complete
 ### CLI
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops) | Visual guide mapping out the DevOps landscape with learning resources | AWS CLI, Cloud Infrastructure, DevOps Tools | Self-paced |
+[Automating AWS Operations with the AWS CLI](https://app.pluralsight.com/library/courses/automating-aws-operations-aws-cli/table-of-contents) | AWS CLI Setup for Operations | AWS CLI, Cloud Infrastructure, DevOps Tools | 1 hour |
+[AWS Operations - Skill path](https://app.pluralsight.com/paths/skill/aws-operations) | AWS Operations path, deep dive into deployments with AWS | AWS CLI, Cloud Infrastructure, DevOps Tools | 16 hours |
 
 ### IaC
 | Course Name | Description | Skills Covered | Time to Complete |
