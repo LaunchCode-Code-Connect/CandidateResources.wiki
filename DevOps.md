@@ -4,6 +4,7 @@
 Course Name | Description | Skills Covered | Time to Complete
 -- | -- | -- | --
 [FreeCodeCamp's DevOps Course](https://www.freecodecamp.org/news/devops-engineering-course-for-beginners/) | Video-based course covering DevOps fundamentals and tools | DevOps Tools, Linux Basics, Automation | 12 hours
+[LaunchCode's Linux Introduction](https://education.launchcode.org/linux/) | Text-based course covering Introductory Linux environment and tooling | Linux, Bash, Package Management, Userspace Applications, Web Servers, systemd | 12 hours
 
 ## Scripting
 ### Bash
