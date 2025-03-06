@@ -3,14 +3,7 @@
 
 Course Name | Description | Skills Covered | Time to Complete
 -- | -- | -- | --
-FreeCodeCamp's DevOps Course | Video-based course covering DevOps fundamentals and tools | DevOps Tools, Linux Basics, Automation | 12 hours
-
-</body></html># DevOps Resources by Category
-
-## Linux
-| Course Name | Description | Skills Covered | Time to Complete |
-|---|---|---|---|
-|[[FreeCodeCamp's DevOps Course](https://www.freecodecamp.org/news/devops-engineering-course-for-beginners/)](https://www.freecodecamp.org/news/devops-engineering-course-for-beginners/)| Video-based course covering DevOps fundamentals and tools | DevOps Tools, Linux Basics, Automation | 12 hours |
+[FreeCodeCamp's DevOps Course](https://www.freecodecamp.org/news/devops-engineering-course-for-beginners/) | Video-based course covering DevOps fundamentals and tools | DevOps Tools, Linux Basics, Automation | 12 hours
 
 ## Scripting
 ### Bash
