@@ -64,7 +64,7 @@ Course Name | Description | Skills Covered | Time to Complete
 ## Testing
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-|[[Introduction to DevOps Concepts - DigitalOcean](https://www.digitalocean.com/community/tutorials/an-introduction-to-continuous-integration-delivery-and-deployment)](https://www.digitalocean.com/community/tutorials/an-introduction-to-continuous-integration-delivery-and-deployment)| Comprehensive introduction to CI/CD principles and DevOps fundamentals | CI/CD, Testing, Deployment Strategies | 30 minutes |
+[Introduction to DevOps Concepts - DigitalOcean](https://www.digitalocean.com/community/tutorials/an-introduction-to-continuous-integration-delivery-and-deployment)| Comprehensive introduction to CI/CD principles and DevOps fundamentals | CI/CD, Testing, Deployment Strategies | 30 minutes |
 [How To Set Up a CI/CD Pipeline with Kubernetes - DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-ci-cd-pipeline-with-kubernetes-part-1)| Tutorial series on building complete CI/CD pipelines with Kubernetes | Kubernetes, CI/CD, Testing | 4 hours |
 
 ## Containerization
