@@ -10,7 +10,7 @@ Course Name | Description | Skills Covered | Time to Complete
 ### Bash
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-[FreeCodeCamp's DevOps Course](https://www.freecodecamp.org/news/devops-engineering-course-for-beginners/) | Video-based course covering DevOps fundamentals and tools | DevOps Tools, Bash Scripting, Automation | 12 hours |
+[Creating Shell Scripts in Enterprise Linux](https://app.pluralsight.com/library/courses/creating-shell-scripts-enterprise-linux/table-of-contents) | Video-based course covering Bash Scripting, automating boring stuff | Linux, Bash, Shell Scriptin | 2 hours |
 
 ### Python
 | Course Name | Description | Skills Covered | Time to Complete |
@@ -20,7 +20,7 @@ Course Name | Description | Skills Covered | Time to Complete
 ### Node
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops) | Visual guide mapping out the DevOps landscape with learning resources | DevOps Tools, Node.js, Automation | Self-paced |
+[Automating Node.js 6 with NPM Scripts](https://app.pluralsight.com/library/courses/automating-nodejs-npm-scripts/table-of-contents) | Speed up Dev environment with NPM scripts | Node.js, NPM Scripts | 3 hours |
 
 ## AWS
 ### CLI
