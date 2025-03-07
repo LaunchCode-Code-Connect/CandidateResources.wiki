@@ -45,6 +45,7 @@ Course Name | Description | Skills Covered | Time to Complete
 |---|---|---|---|
 [Automating Infrastructure on DigitalOcean with Terraform](https://www.digitalocean.com/community/tutorials/how-to-use-terraform-with-digitalocean)| Guide to infrastructure as code using Terraform with DigitalOcean | Terraform, IaC, Resource Management | 2 hours |
 [HashiCorp Learn - Terraform](https://learn.hashicorp.com/terraform)| Official Terraform tutorials covering everything from basics to advanced concepts | Terraform, IaC, Modules, State Management | 6 hours |
+[Terraform - Getting Started](https://app.pluralsight.com/library/courses/terraform-getting-started-2023/table-of-contents)| Guide to infrastructure as code using Terraform in public and private cloud | Terraform, IaC, public, private cloud | 5 hours |
 
 ## Pipelines
 ### Jenkins
