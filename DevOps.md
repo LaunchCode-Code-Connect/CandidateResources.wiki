@@ -23,7 +23,6 @@ Course Name | Description | Skills Covered | Time to Complete
 [Automating Node.js 6 with NPM Scripts](https://app.pluralsight.com/library/courses/automating-nodejs-npm-scripts/table-of-contents) | Speed up Dev environment with NPM scripts | Node.js, NPM Scripts | 3 hours |
 
 ## AWS
-### CLI
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
 [Automating AWS Operations with the AWS CLI](https://app.pluralsight.com/library/courses/automating-aws-operations-aws-cli/table-of-contents) | AWS CLI Setup for Operations | AWS CLI, Cloud Infrastructure, DevOps Tools | 1 hour |
