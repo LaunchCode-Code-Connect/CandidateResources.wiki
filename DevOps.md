@@ -40,17 +40,12 @@ Course Name | Description | Skills Covered | Time to Complete
 ### Jenkins
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops) | Visual guide mapping out the DevOps landscape with learning resources | Jenkins, CI/CD, Pipeline Configuration | Self-paced |
+[Jenkins - Path](https://app.pluralsight.com/paths/skill/continuous-integration-with-jenkins) | CI/CD with Jenkins | Jenkins, CI/CD, Ansible, Puppet | Self-paced |
 
 ### Actions
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-[GitHub Actions - GitHub Learning Lab](https://lab.github.com/githubtraining/github-actions:-hello-world)| Interactive course on creating CI/CD pipelines with GitHub Actions | GitHub Actions, CI/CD, Workflow Automation | 3 hours |
-
-### GitLab
-| Course Name | Description | Skills Covered | Time to Complete |
-|---|---|---|---|
-[GitLab CI/CD Tutorial](https://docs.gitlab.com/ee/ci/quick_start/)| Official tutorial on setting up CI/CD pipelines in GitLab | GitLab CI/CD, Pipeline Configuration, Automation | 2 hours |
+[GitHub Actions - Path](https://app.pluralsight.com/paths/skill/github-actions)| Master workflow and automations with GitHub Actions | GitHub Actions, CI/CD, Workflow Automation | 22 hours |
 
 ## Testing
 | Course Name | Description | Skills Covered | Time to Complete |
