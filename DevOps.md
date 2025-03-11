@@ -64,5 +64,5 @@ Course Name | Description | Skills Covered | Time to Complete
 ## Security
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
-[DevOps Roadmap by roadmap.sh](https://roadmap.sh/devops)| Visual guide mapping out the DevOps landscape with learning resources | DevSecOps, Security Practices, Compliance | Self-paced |
-[Google Cloud DevOps](https://cloud.google.com/training/devops-engineer)| Free modules covering DevOps practices on Google Cloud | Cloud DevOps, Security, Deployment Automation | 5 hours |
+[DevOps Foundations: Security and DevSecOps](https://app.pluralsight.com/library/courses/devops-foundations-security-devsecops/table-of-contents)| Security controls, understanding threats within your application infrastructure | DevSecOps | 2 hours |
+[Fundamentals of DevSecOps](https://app.pluralsight.com/paths/skill/fundamentals-of-devsecops)| DevSecOps and CI/CD | Vulnerability scans, testing tools, monitoring, alerts | 10 hours |
