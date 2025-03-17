@@ -4,8 +4,8 @@ DevOps is a set of practices that combines software development (Dev) and IT ope
 ## Why We Recommend It
 We recommend DevOps practices because they significantly enhance productivity and reliability in software development. By implementing automated testing, continuous integration, and infrastructure as code, teams can deploy more frequently with fewer errors. Organizations adopting DevOps typically experience faster time to market, improved quality, and greater ability to respond to customer needs. The cross-functional skills acquired through DevOps also make team members more versatile and valuable in today's technology landscape.
 
-<html><head></head><body><h1>DevOps Resources by Category</h1>
-<h2>Linux</h2>
+#DevOps Resources by Category
+## Linux
 
 Course Name | Description | Skills Covered | Time to Complete
 -- | -- | -- | --
