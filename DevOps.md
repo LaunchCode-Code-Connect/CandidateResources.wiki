@@ -34,7 +34,7 @@ Course Name | Description | Skills Covered | Time to Complete
 [Automating AWS Operations with the AWS CLI](https://app.pluralsight.com/library/courses/automating-aws-operations-aws-cli/table-of-contents) | AWS CLI Setup for Operations | AWS CLI, Cloud Infrastructure, DevOps Tools | 1 hour |
 [AWS Operations - Skill path](https://app.pluralsight.com/paths/skill/aws-operations) | AWS Operations path, deep dive into deployments with AWS | AWS CLI, Cloud Infrastructure, DevOps Tools | 16 hours |
 
-## Infra
+## Infrastructure as Code (IaC)
 ### Terraform
 | Course Name | Description | Skills Covered | Time to Complete |
 |---|---|---|---|
