@@ -8,6 +8,7 @@ Every month, LaunchCode's Career Outcomes teams hosts Lunch N' Learn session wit
 |---|---|---|---|
 |[Narrative for Interviews](https://www.youtube.com/watch?v=Z6oKokBXwl8) | Colin guides you through creating stronger narratives to highlight during interviews in this session. | Behavioral Interviewing | N/A |
 |[Market Update](https://www.youtube.com/watch?v=VfO24BYYT8s)|This session gives an update on the skills we're looking for, the state of the job market, and recommendations for how to stay active as a candidate| Skills Building |N/A|
+|[Data Pathways](https://www.youtube.com/watch?v=6a5_wfea3O4) | This session covers different options for exploring a career using data. | Data Analysis | N/A |
 |[How to Update Your Resume](https://youtu.be/iBFcmPj5L38)| This session covers how to keep your resume updated for specific job applications and how to read through a job description to understand what you need to highlight on your resume. | Resume | N/A |
 |[How to Get Started on Project Work](https://youtu.be/6wiHj5kyZTU)| This session covers an example on how to get started on project work. It will take you through the brainstorming process, how to lay out a project planning document, and finally start setting up a schedule for you to complete the project. | Project Ideation and Set Up | [Solo Project Planning Template](https://docs.google.com/document/d/1DehG6ZJlpg9P6nTlOChcKfHASnvk3ffqLjTaX7FjseU/copy?usp=sharing_blank), [Project Planning Lunch N' Learn Slides](https://github.com/user-attachments/files/18398887/Project.Planning.Lunch.N.Learn.pdf)|
 
