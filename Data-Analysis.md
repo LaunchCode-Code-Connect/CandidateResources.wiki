@@ -18,12 +18,15 @@ The Data field continues to grow in demand as companies work through more data o
 ### Excel Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
- |[]()| description | skills | time|
+ |[Microsoft Excel for Data Analysis](https://app.pluralsight.com/paths/skills/microsoft-excel-for-data-analysts)| This Pluralsight pathway will get you up to speed on how to use Excel for Data Analysis | Excel | 7 hours|
 
 ### Power BI Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
- |[]()| description | skills | time|
+ |[Micosoft Power BI for Analysts](https://app.pluralsight.com/paths/skills/microsoft-power-bi-for-analysts)| description | Power BI | time|
+ |[Data Preparation with Power Query in Power BI](https://app.pluralsight.com/library/courses/59fbb159-e8c9-4454-a818-9f3ecd1aa4db)| This Pluralsight course will teach you how to use Power Query to load, clean, and manipulate data to use for visualizations. | Power Query | 1 hour |
+ |[Modeling Data in Power BI](https://app.pluralsight.com/library/courses/1525f4df-e908-45d0-9fc3-abf687134aa2)| This Pluralsight course will teach you how to work with data from different sources and how to use it with Power BI. | Relationships, Loading Data, Reporting, DAX | 4.5 hours |
+ |[Building your first Power BI Report](https://app.pluralsight.com/library/courses/56f7680c-11bf-40a3-8969-7b53918bd49c)| This Pluralsight course will teach you how to load and structure data to use when building reports. | Report Building, Data Modeling | 1.5 hours |
 
 ### Tableau Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
