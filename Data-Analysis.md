@@ -33,10 +33,6 @@ The Data field continues to grow in demand as companies work through more data o
 |---|---|---|---|
 <!--- |[]()| description | skills | time|--->
 
-### SQL Analysis Resources
-| Course Name | Description  | Skills Covered | Time to Complete |
-|---|---|---|---|
-<!--- |[]()| description | skills | time|--->
 
 
 <!---
