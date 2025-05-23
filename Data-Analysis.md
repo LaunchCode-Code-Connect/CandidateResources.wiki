@@ -1,7 +1,7 @@
 # Introduction to Data Analysis
 WIP
 
-## Why we recommend Data Analysis
+## Why We Recommend Data Analysis
 WIP
 
 ### General Data Analysis Resources
@@ -30,11 +30,6 @@ WIP
  |[]()| description | skills | time|
 
 ### SQL Analysis Resources
-| Course Name | Description  | Skills Covered | Time to Complete |
-|---|---|---|---|
- |[]()| description | skills | time|
-
-### Databricks Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
  |[]()| description | skills | time|
