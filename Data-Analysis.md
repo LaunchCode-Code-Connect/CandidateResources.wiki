@@ -8,7 +8,7 @@ The Data field continues to grow in demand as companies work through more data o
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
  |[Data Analysis for Storytelling](https://app.pluralsight.com/library/courses/data-analysis-storytelling/table-of-contents)| This Pluralsight course will give you insight into data analysis and how it's used for storytelling in an organization. | Data Analysis Techniques, Data Insights, Data Driven Narratives | 1.5 hours |
-|[]()| description | skills | time|
+|[]()| description | skills | time|--->
 
 ### Python Data Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
@@ -31,12 +31,12 @@ The Data field continues to grow in demand as companies work through more data o
 ### Tableau Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
- |[]()| description | skills | time|
+<!--- |[]()| description | skills | time|--->
 
 ### SQL Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
- |[]()| description | skills | time|
+<!--- |[]()| description | skills | time|--->
 
 
 <!---
