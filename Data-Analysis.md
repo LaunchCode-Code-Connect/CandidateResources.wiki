@@ -15,6 +15,8 @@ The Data field continues to grow in demand as companies work through more data o
 |---|---|---|---|
  |[Python for Data Analysis](https://app.pluralsight.com/paths/skill/python-for-data-analysis)| This track will introduce you to all the ways that you can use Python to enable effective data analysis! | Python | 30 hours |
 |[Geeks for Geeks Python Data Analysis Cheat Sheet](https://www.geeksforgeeks.org/data-analysis-with-python/)| This is a great resource for getting familiar with using NumPy and Pandas for Data Analysis. It also offers guidance on the different parts of Data Analysis using Python. | NumPy, Pandas | N/A|
+|[
+Python: Exploratory Data Analysis](https://app.pluralsight.com/paths/skill/python-exploratory-data-analysis)| This Pluralsight course will teach you how to conduct Exploratory Data Analysis using Python. | EDA | 4 Hours|
 
 
 
