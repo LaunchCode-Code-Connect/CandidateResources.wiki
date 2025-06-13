@@ -10,6 +10,9 @@ The Data field continues to grow in demand as companies work through more data o
  |[Data Analysis for Storytelling](https://app.pluralsight.com/library/courses/data-analysis-storytelling/table-of-contents)| This Pluralsight course will give you insight into data analysis and how it's used for storytelling in an organization. | Data Analysis Techniques, Data Insights, Data Driven Narratives | 1.5 hours |
 |[Becoming a Data Analyst](https://app.pluralsight.com/library/courses/data-analyst-becoming/table-of-contents)| This will help introduce you to the different parts of data analysis, what's involved in the career, and how to get started in the field. | General Information | 30 mins |
 |[The Data Analysis Workflow](https://app.pluralsight.com/library/courses/data-analysis-workflow/table-of-contents)| This Pluralsight course will help you identify problems that can be addressed through data analysis and introduce you to how data is processed for projects. | Data Cleaning, Visual Storytelling, Identifying Data Sources | 45 mins |
+|[Data Analysis with Alteryx](https://app.pluralsight.com/paths/skill/data-analysis-with-alteryx)| This Pluralsight pathway will teach you how to effectively use the Alteryx platform for data analysis. | Alteryx | 7 hours |
+
+
 
 ### Python Data Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
@@ -24,6 +27,9 @@ The Data field continues to grow in demand as companies work through more data o
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
  |[Microsoft Excel for Data Analysis](https://app.pluralsight.com/paths/skills/microsoft-excel-for-data-analysts)| This Pluralsight pathway will get you up to speed on how to use Excel for Data Analysis | Excel | 7 hours|
+|[Data Analysis Functions and Techniques in Microsoft Excel](https://app.pluralsight.com/library/courses/microsoft-excel-data-analysis-functions-techniques/table-of-contents)| This Pluralsight course will help you get a more in-depth understanding of the functionalities that Microsoft Excel has for Data Analysis. | Logical Functions, Conditional Functions, Lookup Functions, Reference Functions | 50 mins |
+
+
 
 ### Power BI Data Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
