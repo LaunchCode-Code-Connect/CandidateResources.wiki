@@ -4,6 +4,9 @@ Data Analysis is a career path focused on taking data, cleaning it up, digging t
 ## Why We Recommend Data Analysis
 The Data field continues to grow in demand as companies work through more data on their business than they've ever had access to! It's a great way to see a tangible impact on the business, as you would be developing reports that help inform decisions.
 
+## Skill Update!
+Have you completed one of the courses below or a different course or certification related to AWS? If you are an active candidate working with LaunchCode, please let us know by filling out [this form](https://forms.gle/1C6Bei8kKEvLB68JA). Our team reviews submissions on a weekly basis and will update your LaunchCode candidate profile with a note to let the Career Outcomes team know that you have completed a new course!
+
 ### General Data Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
