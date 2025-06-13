@@ -8,7 +8,8 @@ The Data field continues to grow in demand as companies work through more data o
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
  |[Data Analysis for Storytelling](https://app.pluralsight.com/library/courses/data-analysis-storytelling/table-of-contents)| This Pluralsight course will give you insight into data analysis and how it's used for storytelling in an organization. | Data Analysis Techniques, Data Insights, Data Driven Narratives | 1.5 hours |
-<!---|[]()| description | skills | time|--->
+|[Becoming a Data Analyst](https://app.pluralsight.com/library/courses/data-analyst-becoming/table-of-contents)| This will help introduce you to the different parts of data analysis, what's involved in the career, and how to get started in the field. | General Information | 30 mins |
+|[]()| description | skills | time|
 
 ### Python Data Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
@@ -35,7 +36,8 @@ The Data field continues to grow in demand as companies work through more data o
 ### Tableau Data Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
-<!--- |[]()| description | skills | time|--->
+|[Tableau Official How To Videos](https://public.tableau.com/app/learn/how-to-videos)| Take a look at the official videos from Tableau on how to get started with Tableau Public! | Navigating Tableau, Connecting to Data, Setting up Charts | 20 mins |
+|[Build Your First Dashboard with Tableau](https://app.pluralsight.com/library/courses/build-first-dashboard-tableau/table-of-contents)| This 2023 Pluralsight course will walk you through how to create your first Tableau Dashboard. | Dashboards | 45 mins |
 
 
 
