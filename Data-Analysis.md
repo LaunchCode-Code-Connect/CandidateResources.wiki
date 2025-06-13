@@ -9,8 +9,7 @@ The Data field continues to grow in demand as companies work through more data o
 |---|---|---|---|
  |[Data Analysis for Storytelling](https://app.pluralsight.com/library/courses/data-analysis-storytelling/table-of-contents)| This Pluralsight course will give you insight into data analysis and how it's used for storytelling in an organization. | Data Analysis Techniques, Data Insights, Data Driven Narratives | 1.5 hours |
 |[Becoming a Data Analyst](https://app.pluralsight.com/library/courses/data-analyst-becoming/table-of-contents)| This will help introduce you to the different parts of data analysis, what's involved in the career, and how to get started in the field. | General Information | 30 mins |
-|[
-The Data Analysis Workflow](https://app.pluralsight.com/library/courses/data-analysis-workflow/table-of-contents)| This Pluralsight course will help you identify problems that can be addressed through data analysis and introduce you to how data is processed for projects. | Data Cleaning, Visual Storytelling, Identifying Data Sources | 45 mins |
+|[The Data Analysis Workflow](https://app.pluralsight.com/library/courses/data-analysis-workflow/table-of-contents)| This Pluralsight course will help you identify problems that can be addressed through data analysis and introduce you to how data is processed for projects. | Data Cleaning, Visual Storytelling, Identifying Data Sources | 45 mins |
 
 ### Python Data Analysis Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
