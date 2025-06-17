@@ -16,13 +16,13 @@ Have you completed one of the courses below or a different course or certificati
 
 ### Languages and Frameworks for Data Engineering Resources
 #### Python
-| Course Name   | Description                                                                                                                                                                                                                                                                         | Skills Covered            | Time to Complete |
-| ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- | ---------------- |
+| Course Name | Description  | Skills Covered | Time to Complete |
+|---|---|---|---|
 | [Python for Data Engineers](https://app.pluralsight.com/paths/skill/python-for-data-engineers) | This comprehensive Pluralsight path will teach you all the ins and outs of how to use Python for Data Engineering. There are Pluralsight labs included in this course, and we highly recommend following them to get some hands on experience with the concepts you'll learn about! | Pandas, PySpark, Airflow, ETL, Automation | 10 hours         |
 
 #### SQL for Data Engineering Resources
-| Course Name   | Description                                                                                                                                                          | Skills Covered  | Time to Complete |
-| --------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------- | ---------------- |
+| Course Name | Description  | Skills Covered | Time to Complete |
+|---|---|---|---|
 | [SQL For Data Engineering](https://app.pluralsight.com/library/courses/sql-data-engineers/table-of-contents)                                        | This course focuses specifically on how to use your SQL skills in Data Engineering. You'll learn about analysis, query optimization, workflow integration, and more! | SQL, Query Optimization   | 1 hour           |
 | [Querying Data from PostgreSQL](https://app.pluralsight.com/library/courses/querying-data-postgresql/table-of-contents)                             | PostgreSQL is being used more and more when it comes to data engineering and data analysis. This course will walk you though how to query data from PostgreSQL       | Data Querying             | 2 hours          |
 | [Combining and Filtering Data with PostgreSQL 9](https://app.pluralsight.com/library/courses/combining-filtering-data-postgresql/table-of-contents) | This course will teach you how to use PostgreSQL to expand your queries to filter and combine data.                                                                  | Join Types, SQL Functions | 2 hours          |
