@@ -20,9 +20,8 @@ Have you completed one of the courses below or a different course or certificati
 
 | Course Name | Description | Skills Covered | Time to Complete |
 | ----------- | ----------- | -------------- | ---------------- |
-
- |[Python for Data Engineers](https://app.pluralsight.com/paths/skill/python-for-data-engineers)| This comprehensive Pluralsight path will teach you all the ins and outs of how to use Python for Data Engineering. There are Pluralsight labs included in this course, and we highly recommend following them to get some hands on experience with the concepts you'll learn about!  | Pandas, PySpark, Airflow, ETL, Automation | 10 hours |
- |[Python Data Essentials](https://app.pluralsight.com/paths/skill/python-data-essentials)| This course will introduce you to coding with Python, specifically for working in a data related career. | Python, Data Structures | 5 hours |
+|[Python for Data Engineers](https://app.pluralsight.com/paths/skill/python-for-data-engineers)| This comprehensive Pluralsight path will teach you all the ins and outs of how to use Python for Data Engineering. There are Pluralsight labs included in this course, and we highly recommend following them to get some hands on experience with the concepts you'll learn about!  | Pandas, PySpark, Airflow, ETL, Automation | 10 hours |
+|[Python Data Essentials](https://app.pluralsight.com/paths/skill/python-data-essentials)| This course will introduce you to coding with Python, specifically for working in a data related career. | Python, Data Structures | 5 hours |
  
 
 #### SQL for Data Engineering Resources
