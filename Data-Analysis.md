@@ -35,6 +35,7 @@ Have you completed one of the courses below or a different course or certificati
 
 
 ### Power BI Data Analysis Resources
+Power BI is one of the most popular tools used to build data visualizations. It is integrated with many Microsoft tools like Excel, Azure, and SQL Server. Power BI can be picked up fairly quickly if users are well-versed with Excel and tends to be more user friendly than Tableau. There's access to real-time data and built in API access.
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
  |[Micosoft Power BI for Analysts](https://app.pluralsight.com/paths/skills/microsoft-power-bi-for-analysts)| description | Power BI | time|
@@ -43,6 +44,7 @@ Have you completed one of the courses below or a different course or certificati
  |[Building your first Power BI Report](https://app.pluralsight.com/library/courses/56f7680c-11bf-40a3-8969-7b53918bd49c)| This Pluralsight course will teach you how to load and structure data to use when building reports. | Report Building, Data Modeling | 1.5 hours |
 
 ### Tableau Data Analysis Resources
+While similar to Power BI, Tableau can be more expensive. It offers a wider use of languages than Power BI and is more targeted at Data Analysts who need to build complex or advanced visualizations. Tableau can also be used on the macOS, whereas Power BI is optimized for Windows operating systems. 
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
 |[Tableau Official How To Videos](https://public.tableau.com/app/learn/how-to-videos)| Take a look at the official videos from Tableau on how to get started with Tableau Public! | Navigating Tableau, Connecting to Data, Setting up Charts | 20 mins |
