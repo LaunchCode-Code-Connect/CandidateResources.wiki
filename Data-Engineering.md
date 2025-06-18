@@ -32,6 +32,8 @@ Have you completed one of the courses below or a different course or certificati
  |[Combining and Filtering Data with PostgreSQL 9](https://app.pluralsight.com/library/courses/combining-filtering-data-postgresql/table-of-contents) | This course will teach you how to use PostgreSQL to expand your queries to filter and combine data. | Join Types, SQL Functions | 2 hours |
 
 #### Additional Languages and Frameworks
+| Course Name | Description | Skills Covered | Time to Complete |
+| ----------- | ----------- | -------------- | ---------------- |
  |[Apache Spark 3 Fundamentals](https://app.pluralsight.com/library/courses/apache-spark-3-fundamentals/table-of-contents)| This course will help you build a foundational knowledge of Apache Spark | Apache Spark | 7 hours |
 |[Terraform - Getting Started](https://app.pluralsight.com/library/courses/terraform-getting-started-2023)| This course is focused on building the fundamentals of how to use Terraform. It's a toolset that helps automate infrastructure in the public and private cloud. | Terraform | 5 hours |
 
