@@ -7,7 +7,7 @@ We've seen an increase in job opportunities that ask for candidates with experie
 ## Skill Update!
 Have you completed one of the courses below or a different course or certification related to AWS? If you are an active candidate working with LaunchCode, please let us know by filling out [this form](https://forms.gle/1C6Bei8kKEvLB68JA). Our team reviews submissions on a weekly basis and will update your LaunchCode candidate profile with a note to let the Career Outcomes team know that you have completed a new course!
 
-### Databricks Learning Resources
+### Snowflake Learning Resources
 | Course Name | Description  | Skills Covered |  Time to Complete |
 |---|---|---|---|
 |[Snowflake for Data Analysts](https://app.pluralsight.com/paths/skill/snowflake-for-data-analysts)| This Pluralsight path will teach you the foundations of working with Snowflake from set up to running queries and developing dashboards. | Data Queries, Views, Data Transformations, Data Visualizations | 5 hours |
