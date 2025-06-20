@@ -1,5 +1,3 @@
-# Snowflake!
-
 ## What is Snowflake? 
 Snowflake is a cloud-based data warehousing platform. It allows teams to seamlessly stare data, process queries, and integrate cloud services. It combines a new SQL query engine with an architecture that was built specifically for the cloud.
 
