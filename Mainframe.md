@@ -17,7 +17,14 @@ WIP
 |[Murach's Mainframe COBOL](https://app.pluralsight.com/library/courses/murachs-mainframe-cobol/table-of-contents)| This Pluralsight course is based on the book "Murach's Mainframe COBOL." It teaches the essentials of COBOL language, reports, file handling, CICS (for transactions), and DB2 (for databases). | COBOL Environment Setup, Creating Tables and Reports, Sequential Files| 6 hours| 
 |[CICS Application Programming Fundamentals (COBOL)](https://app.pluralsight.com/library/courses/cics-application-programming-fundamentals-cobol/table-of-contents)| This Pluralsight course is an introduction to CICS application programming using COBOL. | CICS Environment Setup, CRUD Application Building | 9 hours|
 
-
+### IBM z/OS Mainframe Resources
+| Course Name | Description  | Skills Covered | Time to Complete |
+|---|---|---|---|
+|[Introduction to IBM z/OS](https://app.pluralsight.com/library/courses/introduction-ibm-zos-mainframe/table-of-contents)| This Pluralsight course is an introduction to IBM Z mainframe architecture. It will help you build a foundation to understand how IBM Z is implemented. | Mainframe Security | 1.5 hours|
+|[Learning COBOL Programming with VSCode](https://app.pluralsight.com/library/courses/learning-cobol-programming-vscode-2/table-of-contents)| This Pluralsight course will help build a foundation for coding with COBOL.| COBOL Syntax, Intrinsic Functions, Branching Logic| 1.5 hours |
+|[Introduction to z/OS Commands and Panels](https://app.pluralsight.com/library/courses/introduction-zos-commands-and-panels/table-of-contents)| This Pluralsight course will help you understand how to navigate ISPF/PDF dialogs and TSO/E command interfaces. | User Interfaces, Data Sets, z/OS Commands | 1 hour |
+|[Introducing z/OS Unix System Services](https://app.pluralsight.com/library/courses/introducing-zos-unix-system-services/table-of-contents)| This Pluralsight course describes how open standards are implemented in a z/OS system by z/OS UNIX.| z/OS UNIX Shell and Utilities, z/OS Commands | 3.5 hours|
+|[Systems Programming on IBM Z](https://app.pluralsight.com/library/courses/systems-programming-ibm-z/table-of-contents)| This Pluralsight course will teach you about DB2 database management on mainframe systems and administration of z/OS system libraries. | VSAM, Generation Data Groups, RAIM, DB2 | 2 hours| 
 
 
 <!---
