@@ -2,12 +2,12 @@
 Mainframes are high-performance computers that are dedicated to processing billions of calculations and transactions in real time. Mainframe developers create and maintain the applications that keep mainframes running.
 
 ## Why we recommend Mainframe
-Mainframe is the foundation of many companies, particularly in insurance and banking. It offers a stable career path with opportunities to grow into senior level positions. 
+Mainframe is the foundation of many companies, particularly in insurance and banking. It offers a stable career path with opportunities to grow into senior-level positions. 
 
 ### Mainframe Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
- |[Mainframe Development: Big Picture](https://app.pluralsight.com/library/courses/mainframe-development-big-picture/table-of-contents)| This Pluralsight course gives an introduction mainframe architecture, history, and continued relevance in enterprise computing. | Mainfram Architecture | 2 hours |
+ |[Mainframe Development: Big Picture](https://app.pluralsight.com/library/courses/mainframe-development-big-picture/table-of-contents)| This Pluralsight course gives an introduction to mainframe architecture, history, and continued relevance in enterprise computing. | Mainframe Architecture | 2 hours |
 |[TSO/ISPF Getting Started](https://app.pluralsight.com/library/courses/tso-ispf-getting-started/table-of-contents)| This Pluralsight course builds the foundation for understanding ISPF utilities for program analysis and project management. | ISPF Navigation and Editing | 2 hours|
 |[COBOL Big Picture](https://app.pluralsight.com/library/courses/cobol-big-picture/table-of-contents)| This Pluralsight course teaches you COBOL's basic language features and what the common use cases are for COBOL programming.| COBOL Ecosystem| 1.5 hours|
  |[CICS Transaction Server: The Big Picture](https://app.pluralsight.com/library/courses/cics-transaction-server-big-picture/table-of-contents)| This Pluralsight course teaches you how CICS Transaction Server fits into enterprise computing. | CICS Overview | 2 hours |
