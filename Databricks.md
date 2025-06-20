@@ -1,6 +1,4 @@
-# Databricks!
-
-## What is Databricks? 
+## Introduction to Databricks 
 Databricks is a cloud-based platform that focuses on data processing and analysis. It allows users to process large amounts of data in a unified place. One of the big benefits of Databricks is that it makes it easier for their users to see all of their data in one location. Because of this, it tends to be more efficient to query and analyze their data. 
 
 ## Why we recommend it
