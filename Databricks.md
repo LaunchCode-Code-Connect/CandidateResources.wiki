@@ -12,12 +12,10 @@ Have you completed one of the courses below or a different course or certificati
 ### Databricks Learning Resources
 | Course Name | Description  | Skills Covered |  Time to Complete |
 |---|---|---|---|
- |[Databricks Essentials](https://app.pluralsight.com/paths/skill/databricks-essentials)| This Pluralsight path will  | skills | 8 hours |
- |[Databricks Fundamentals](https://www.databricks.com/training/catalog/databricks-fundamentals-2206)| description | skills | 1 hour |
-|[Apache Spark for Databricks](https://app.pluralsight.com/paths/skill/apache-spark-on-databricks)| description | skills | 14 hours |
-|[Create Your First Workspace Using Databricks Express](https://www.databricks.com/training/catalog/create-your-first-workspace-using-databricks-express-3697)| description | skills | 2 hours |
- |[Databricks Tutorials](https://www.databricks.com/resources/demos/library?type=2031)| description | skills | N/A |
-
+ |[Databricks Essentials](https://app.pluralsight.com/paths/skill/databricks-essentials)| This Pluralsight path will teach you the fundamentals of how to get started with the Databricks platform.  | Data Lakes, SQL, Automation, ETL Pipelines | 8 hours |
+ |[Databricks Fundamentals](https://www.databricks.com/training/catalog/databricks-fundamentals-2206)| This short course from Databricks will help introduce you to the platform and what you can accomplish with it. While it is not technical in nature, this will help you get a better understanding of why companies use Databricks, which is great information to have for future interviews! | Databricks Intro | 1 hour |
+|[Apache Spark for Databricks](https://app.pluralsight.com/paths/skill/apache-spark-on-databricks)| Apache Spark is an engine for large scale data processing. It's at the heart of Databricks, so it's an important tool understand. This course will take you through how to get started with Apache Spark on Databricks and how to start using it effectively. | Handling Batch Data, Windowing and Join Operations, Optimization | 14 hours |
+|[Getting Started with Data Engineering on Databricks](https://www.databricks.com/resources/ebook/get-started-data-engineering-databricks)| This official Databricks course will teach you how to use the core components of the platform, how to create and manage clusters and Delta Lake tables, and how to integrate version control using Git. | Git, Data Lake Tables | 2 hours|
 
 <!---
 
