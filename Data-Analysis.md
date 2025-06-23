@@ -42,6 +42,7 @@ Power BI is one of the most popular tools used to build data visualizations. It 
  |[Data Preparation with Power Query in Power BI](https://app.pluralsight.com/library/courses/59fbb159-e8c9-4454-a818-9f3ecd1aa4db)| This Pluralsight course will teach you how to use Power Query to load, clean, and manipulate data to use for visualizations. | Power Query | 1 hour |
  |[Modeling Data in Power BI](https://app.pluralsight.com/library/courses/1525f4df-e908-45d0-9fc3-abf687134aa2)| This Pluralsight course will teach you how to work with data from different sources and how to use it with Power BI. | Relationships, Loading Data, Reporting, DAX | 4.5 hours |
  |[Building your first Power BI Report](https://app.pluralsight.com/library/courses/56f7680c-11bf-40a3-8969-7b53918bd49c)| This Pluralsight course will teach you how to load and structure data to use when building reports. | Report Building, Data Modeling | 1.5 hours |
+|[Get samples for Power BI](https://learn.microsoft.com/en-us/power-bi/create-reports/sample-datasets)| This official Microsoft resource will help you find data to use to practice creating Power BI dashboards and reports. | Sample Data | N/A | 
 
 ### Tableau Data Analysis Resources
 While similar to Power BI, Tableau can be more expensive. It offers a wider use of languages than Power BI and is more targeted at Data Analysts who need to build complex or advanced visualizations. Tableau can also be used on the macOS, whereas Power BI is optimized for Windows operating systems. 
