@@ -1,13 +1,13 @@
 # Introduction to Software Development
-WIP
+Software development continues to be the backbone of most of the technology we interact with daily. It forms the foundation of many companies as they build websites and products to support their customers. 
 
-## Why we recommend Software Development
-WIP
+## Why We Recommend Software Development
+This is where we started training driven individuals at LaunchCode and continues to be our main focus. Learning software development builds a solid foundation for you to explore other career paths as a developer. You may find yourself using this knowledge even in careers that may not focus directly on software development. 
 
 ### C# Pluralsight Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
- |[C#: The Big Picture](https://app.pluralsight.com/library/courses/c-sharp-big-picture/table-of-contents)| This course will teach you core concepts and prepare you to kick start your learning journey to C# mastery. | C#, C# Libraries | 2 hours |
+ |[C#: The Big Picture](https://app.pluralsight.com/library/courses/c-sharp-big-picture/table-of-contents)| This course will teach you core concepts and prepare you to kick-start your learning journey to C# mastery. | C#, C# Libraries | 2 hours |
  |[C# Fundamentals](https://app.pluralsight.com/library/courses/c-sharp-10-fundamentals/table-of-contents)| This course covers the fundamentals that make C# run. | Syntax, Methods, Strings, Arrays, Testing, Handling Exceptions | 18 hours |
  |[Debugging C#](https://app.pluralsight.com/library/courses/c-sharp-10-debugging/table-of-contents)| This course will teach you how to debug in C#. | Debugging | 5 hours |
  |[Object-oriented Programming in C#](https://app.pluralsight.com/library/courses/c-sharp-10-object-oriented-programming/table-of-contents)| This course will teach you how to design and build your classes and class hierarchies using OO principles. | Classes, Testing | 9 hours |
