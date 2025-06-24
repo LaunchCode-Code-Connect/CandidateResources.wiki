@@ -26,6 +26,7 @@ This is where we started training driven individuals at LaunchCode and continues
  |[C# Playbook](https://app.pluralsight.com/library/courses/c-sharp-10-playbook/table-of-contents)| This course will prepare your for more advanced topics in C# that will allow you to better solve complex problems.  | Control Flow and Loops, Interfaces, Data-Driven Coding and Patterns, LINQ, Error Handling, Testing, Async Programming | 16 hours|
  |[What's New in C# 10](https://app.pluralsight.com/library/courses/c-sharp-10-whats-new/table-of-contents)| This course will teach you the changes around namespaces, structs and lambdas as well as some other features that will make you more productive as you write C#. | Namespaces, Lambdas, Structs | 2 hours |
 
+<!---
 ### Java Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
@@ -35,6 +36,7 @@ This is where we started training driven individuals at LaunchCode and continues
 | Course Name | Description  | Skills Covered | Time to Complete |
 |---|---|---|---|
  |[]()| description | skills | time|
+--->
 
 <!---
  |[]()| description | skills | time|
