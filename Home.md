@@ -18,7 +18,7 @@ Click any of the links below to go straight to the resources you're looking for!
 || [AWS and Cloud](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/AWS-and-Cloud) | [Data Analysis](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Data-Analysis) | [Data Engineering](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Data-Engineering) | [Database Admin](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Database-Admin) |
 ||[Databricks](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Databricks) | [DevOps](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/DevOps) | [Mainframe](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Mainframe) | [Professional Skills](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Professional-Skills) |
 ||[Salesforce](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Salesforce) | [ServiceNow](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/ServiceNow) | [Snowflake](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Snowflake)  | [Software Development](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Software-Development) |
-||[Web Development](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Web-Development) |
+||[Web Development](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Web-Development) | | | |
 
 ### Current Top Skills
 | Web and Software<br /> Development  | Data Analysis  | Mainframe  | Misc   |  
