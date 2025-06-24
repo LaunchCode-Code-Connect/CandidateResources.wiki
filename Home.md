@@ -10,6 +10,14 @@ Please view the sidebar for different resources to continue growing your technic
 ## Skill Update!
 Have you completed one of the courses below or a different course or certification? If you are an active candidate working with LaunchCode, please let us know by filling out [this form](https://forms.gle/1C6Bei8kKEvLB68JA). Our team reviews submissions on a weekly basis and will update your LaunchCode candidate profile with a note to let the Career Outcomes team know that you have completed a new course!
 
+## Table of Contents
+Click any of the links below to go straight to the resources you're looking for!
+
+|[AWS and Cloud](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/AWS-and-Cloud | [Data Analysis](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Data-Analysis) | [Data Engineering](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Data-Engineering) | [Database Admin](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Database-Admin) |
+|[Databricks](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Databricks) | [DevOps](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/DevOps) | [Mainframe](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Mainframe) | [Professional Skills](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Professional-Skills) |
+|[Salesforce](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Salesforce) | [ServiceNow](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/ServiceNow) | [Snowflake](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Snowflake)  | [Software Development](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Software-Development) |
+|[Web Development](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Web-Development) | | [ | |
+
 ### Current Top Skills
 | Web and Software<br /> Development  | Data Analysis  | Mainframe  | Misc   |  
 |---|---|---|---|
