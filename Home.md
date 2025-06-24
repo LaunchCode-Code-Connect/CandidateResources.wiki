@@ -13,7 +13,7 @@ Have you completed one of the courses below or a different course or certificati
 ## Table of Contents
 Click any of the links below to go straight to the resources you're looking for!
 
-|<td colspan=3>Table of Contents</td> | 
+|<td colspan=3>Table of Contents</td> | | | |
 |---|---|---|---|
 || [AWS and Cloud](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/AWS-and-Cloud) | [Data Analysis](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Data-Analysis) | [Data Engineering](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Data-Engineering) | [Database Admin](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Database-Admin) |
 ||[Databricks](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Databricks) | [DevOps](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/DevOps) | [Mainframe](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Mainframe) | [Professional Skills](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Professional-Skills) |
