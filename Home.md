@@ -23,9 +23,9 @@ Click any of the links below to go straight to the resources you're looking for!
 ### Current Top Skills
 | Web and Software<br /> Development  | Data Analysis  | Mainframe  | Misc   |  
 |---|---|---|---|
-| [Java](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Software-Development)  | Python   | Cobol  | [AWS](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/AWS-and-Cloud)  | 
-| SQL  | SQL  |   | Python for Scripting  | 
-|   | PowerBI  |   |   | 
+| [Java](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Software-Development)  | [Python](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Data-Analysis#python-data-analysis-resources)  | [Cobol](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Mainframe#introduction-to-mainframe)  | [AWS](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/AWS-and-Cloud)  | 
+| [SQL](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Database-Admin)  | [SQL](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Database-Admin)  |   | Python for Scripting  | 
+|   | [PowerBI](https://github.com/LaunchCode-Code-Connect/CandidateResources/wiki/Data-Analysis#power-bi-data-analysis-resources)  |   |   |
 
 ### General Candidate Resource Recommendations
 |Resource Name | Description | Skills It Improves|
