@@ -6,6 +6,7 @@ Every month, LaunchCode's Career Outcomes teams hosts Lunch N' Learn session wit
 ### 2025
 | Session Name | Description  | Skills Covered | Resources |
 |---|---|---|---|
+|[AI Crash Course](https://youtu.be/qVAfcCJCk9s)| This intro course will provide background and key concepts underlying Large Language Models (LLM).| AI | N/A | 
 |[Narrative for Interviews](https://www.youtube.com/watch?v=Z6oKokBXwl8) | Colin guides you through creating stronger narratives to highlight during interviews in this session. | Behavioral Interviewing | N/A |
 |[Market Update](https://www.youtube.com/watch?v=VfO24BYYT8s)|This session gives an update on the skills we're looking for, the state of the job market, and recommendations for how to stay active as a candidate| Skills Building |N/A|
 |[Data Pathways](https://www.youtube.com/watch?v=6a5_wfea3O4) | This session covers different options for exploring a career using data. | Data Analysis | N/A |
