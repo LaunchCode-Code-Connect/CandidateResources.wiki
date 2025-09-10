@@ -1,8 +1,8 @@
 # Introduction to Machine Learning
-
+Machine Learning is the study and creation of models that allow a computer to complete a task without direct supervision or commands. Many companies use it to make their processes more efficient and to offer a better customer experience. You've likely come across it through predictive text or social media algorithms. 
 
 ## Why We Recommend Machine Learning
-
+As companies continue to collect more and more data on their customers, they are seeking ways to use that data to inform their business decisions or identify ways to improve the customer experience. Learning machine learning concepts will help develop a skill set that will be relevant for years to come as technology continues to evolve with artificial intelligence. 
 
 ### Machine Learning Resources
 | Course Name | Description  | Skills Covered | Time to Complete |
